@@ -1,0 +1,11 @@
+# build outputs (DLL + single-file installer DorfromantikHintSetup.exe)
+bin/
+
+# archived old artifacts
+*.zip
+
+# local editor/tool files
+*.user
+*.suo
+.vs/
+.idea/
