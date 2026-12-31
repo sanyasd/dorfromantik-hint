@@ -1,4 +1,5 @@
-<img width="645" height="382" alt="image" src="https://github.com/user-attachments/assets/f07758bb-640c-41ef-948c-fe4a9c8858e7" />
+<img width="1595" height="852" alt="image" src="https://github.com/user-attachments/assets/a4fae624-ead2-404a-9081-2932aa0ded35" />
+
 
 
 # Dorfromantik Hint (BepInEx 5, Mono)
