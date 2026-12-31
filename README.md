@@ -1,3 +1,6 @@
+<img width="645" height="382" alt="image" src="https://github.com/user-attachments/assets/f07758bb-640c-41ef-948c-fe4a9c8858e7" />
+
+
 # Dorfromantik Hint (BepInEx 5, Mono)
 
 In-game advisor plugin for Dorfromantik.
