@@ -137,9 +137,3 @@ BepInEx 5 (Mono) плагин `DorfromantikHint` (GUID `hermes.dorfromantik.hint
 - `Input.GetMouseButton` может кидать исключение, если активен только новый Input System → сначала
   смотрим `UnityEngine.InputSystem.Mouse.current`, затем фолбэк в try/catch.
 
-## Архив
-
-Старый плагин с вебом (`hermes.dorfromantik.bridge`: HTTP :8765, `state.json`, страница `map.html`)
-сохранён как `C:\Users\sanya\dev\dorfromantik-bridge-archive-v1.3.zip` (исходники, build.sh, bin, tools,
-out). В игре его DLL убран из `BepInEx/plugins` (перенесён в `BepInEx/plugins_old_bridge`), чтобы не
-конфликтовал с новым.
